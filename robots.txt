@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makolon.github.io/sitemap.xml

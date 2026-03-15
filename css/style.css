@@ -8840,7 +8840,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .side-card + .side-card {
-  margin-top: 1.5rem;
+  margin-top: 2rem;
 }
 
 .side-card h3,
@@ -9092,6 +9092,12 @@ h1, h2, h3, h4, h5, h6,
   margin-bottom: 0;
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+@media (min-width: 992px) {
+  .about-side-column {
+    padding-top: 1rem;
+  }
 }
 
 @media (max-width: 1199.98px) {
