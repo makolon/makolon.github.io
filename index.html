@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Makoto Sato | Robot Learning</title>
+    <title>Makoto Sato | Ph.D. Student in Robot Learning at The University of Tokyo</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="robots" content="index, follow">
     <meta
       name="description"
-      content="Makoto Sato is a Ph.D. student at the University of Tokyo working on robot learning, imitation learning, and robot foundation models."
+      content="Academic homepage of Makoto Sato, a Ph.D. student at The University of Tokyo researching robot learning, imitation learning, long-horizon manipulation, world models, and robot foundation models."
     >
     <meta
       name="keywords"
-      content="Makoto Sato, 佐藤 誠人, robot learning, imitation learning, University of Tokyo, Matsuo-Iwasawa Lab, robot foundation models"
+      content="Makoto Sato, 佐藤 誠人, robot learning, imitation learning, long-horizon manipulation, world models, robot foundation models, University of Tokyo, ロボット学習, 模倣学習"
     >
     <meta name="author" content="Makoto Sato">
     <meta name="theme-color" content="#f6f1e8">
@@ -19,20 +19,21 @@
     <link rel="icon" href="images/makoto-sato-profile.jpg">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Makoto Sato | Robot Learning">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Makoto Sato | Robot Learning at The University of Tokyo">
     <meta
       property="og:description"
-      content="Ph.D. student at the University of Tokyo working on robot learning, imitation learning, and robot foundation models."
+      content="Academic homepage of Makoto Sato, a Ph.D. student at The University of Tokyo researching robot learning, imitation learning, long-horizon manipulation, world models, and robot foundation models."
     >
     <meta property="og:url" content="https://makolon.github.io/">
     <meta property="og:site_name" content="Makoto Sato">
     <meta property="og:image" content="https://makolon.github.io/images/makoto-sato-profile.jpg">
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Makoto Sato | Robot Learning">
+    <meta name="twitter:title" content="Makoto Sato | Robot Learning at The University of Tokyo">
     <meta
       name="twitter:description"
-      content="Ph.D. student at the University of Tokyo working on robot learning and robot foundation models."
+      content="Academic homepage of Makoto Sato, a Ph.D. student at The University of Tokyo researching robot learning, imitation learning, long-horizon manipulation, world models, and robot foundation models."
     >
     <meta name="twitter:image" content="https://makolon.github.io/images/makoto-sato-profile.jpg">
 
@@ -55,37 +56,56 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Makoto Sato",
-        "alternateName": "佐藤 誠人",
-        "url": "https://makolon.github.io/",
-        "image": "https://makolon.github.io/images/makoto-sato-profile.jpg",
-        "jobTitle": "Ph.D. Student",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "The University of Tokyo"
-        },
-        "alumniOf": [
+        "@graph": [
           {
-            "@type": "Organization",
-            "name": "Nara Institute of Science and Technology"
+            "@type": "WebSite",
+            "@id": "https://makolon.github.io/#website",
+            "url": "https://makolon.github.io/",
+            "name": "Makoto Sato",
+            "description": "Academic homepage of Makoto Sato, a Ph.D. student in robot learning at The University of Tokyo.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://makolon.github.io/#person"
+            }
           },
           {
-            "@type": "Organization",
-            "name": "Saitama University"
+            "@type": "Person",
+            "@id": "https://makolon.github.io/#person",
+            "name": "Makoto Sato",
+            "alternateName": "佐藤 誠人",
+            "url": "https://makolon.github.io/",
+            "image": "https://makolon.github.io/images/makoto-sato-profile.jpg",
+            "jobTitle": "Ph.D. Student",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "The University of Tokyo",
+              "department": "Graduate School of Engineering"
+            },
+            "alumniOf": [
+              {
+                "@type": "Organization",
+                "name": "Nara Institute of Science and Technology"
+              },
+              {
+                "@type": "Organization",
+                "name": "Saitama University"
+              }
+            ],
+            "knowsAbout": [
+              "Robot learning",
+              "Imitation learning",
+              "Task and motion planning",
+              "Reinforcement learning",
+              "Robot foundation models",
+              "World models",
+              "Long-horizon manipulation",
+              "Physical AI"
+            ],
+            "email": "mailto:makoto.sato@weblab.t.u-tokyo.ac.jp",
+            "sameAs": [
+              "https://github.com/makolon"
+            ]
           }
-        ],
-        "knowsAbout": [
-          "Robot learning",
-          "Imitation learning",
-          "Task and motion planning",
-          "Reinforcement learning",
-          "Robot foundation models",
-          "World models"
-        ],
-        "email": "makoto.sato@weblab.t.u-tokyo.ac.jp",
-        "sameAs": [
-          "https://github.com/makolon"
         ]
       }
     </script>
@@ -105,6 +125,7 @@
           <ul>
             <li class="colorlib-active"><a href="#top">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#pages">Pages</a></li>
             <li><a href="#research">Research</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#experience">Experience</a></li>
@@ -177,14 +198,13 @@
                   </div>
                 </div>
                 <div class="hero-actions ftco-animate">
-                  <a href="#publications" class="btn btn-primary">Selected Publications</a>
+                  <a href="research/" class="btn btn-primary">Research Overview</a>
+                  <a href="publications/" class="btn btn-outline-primary">Publications</a>
                   <a
-                    href="files/makoto-sato-cv.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="cv/"
                     class="btn btn-outline-primary"
                   >
-                    Download CV
+                    CV and Bio
                   </a>
                 </div>
               </div>
@@ -268,6 +288,57 @@
                   </ul>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="pages" class="ftco-section anchor-section page-links-section">
+          <div class="container px-md-5">
+            <div class="section-heading ftco-animate">
+              <span class="section-label">Pages</span>
+              <h2>Browse focused pages for search and sharing</h2>
+              <p>
+                These dedicated pages give a clearer entry point for research themes,
+                publications, biography, and contact details.
+              </p>
+            </div>
+            <div class="page-links-grid">
+              <a class="page-link-card ftco-animate" href="research/">
+                <span class="section-label">Research</span>
+                <h3>Robot learning themes, current directions, and project areas</h3>
+                <p>
+                  Overview of work on scalable imitation learning, test-time scaling,
+                  long-horizon manipulation, and simulation-driven learning.
+                </p>
+                <span class="page-link-cta">Open the research page</span>
+              </a>
+              <a class="page-link-card ftco-animate" href="publications/">
+                <span class="section-label">Publications</span>
+                <h3>Selected papers and drafts in robot learning and world models</h3>
+                <p>
+                  A crawlable publication page with paper titles, venues, and project
+                  context beyond the homepage summary.
+                </p>
+                <span class="page-link-cta">Open the publications page</span>
+              </a>
+              <a class="page-link-card ftco-animate" href="cv/">
+                <span class="section-label">CV</span>
+                <h3>Academic background, appointments, and downloadable PDF CV</h3>
+                <p>
+                  Quick biography, education timeline, research experience, and a
+                  direct link to the latest curriculum vitae.
+                </p>
+                <span class="page-link-cta">Open the CV page</span>
+              </a>
+              <a class="page-link-card ftco-animate" href="contact/">
+                <span class="section-label">Contact</span>
+                <h3>Contact information for collaborations, internships, and talks</h3>
+                <p>
+                  Reach out for academic collaborations and industry projects related
+                  to robot learning, physical AI, and embodied intelligence.
+                </p>
+                <span class="page-link-cta">Open the contact page</span>
+              </a>
             </div>
           </div>
         </section>
@@ -591,14 +662,12 @@
                 </a>
                 <a
                   class="contact-link"
-                  href="files/makoto-sato-cv.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="cv/"
                 >
                   <span class="icon icon-book"></span>
                   <span>
-                    <span class="label">Curriculum Vitae</span>
-                    <span class="value">Download PDF</span>
+                    <span class="label">CV and Biography</span>
+                    <span class="value">Profile page with PDF download</span>
                   </span>
                 </a>
                 <div class="contact-link static-contact">
@@ -619,6 +688,12 @@
               Copyright &copy;<script>document.write(new Date().getFullYear());</script>
               Makoto Sato. Template base by
               <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Colorlib</a>.
+            </p>
+            <p class="footer-links">
+              <a href="research/">Research</a>
+              <a href="publications/">Publications</a>
+              <a href="cv/">CV</a>
+              <a href="contact/">Contact</a>
             </p>
           </div>
         </footer>

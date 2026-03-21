@@ -56,7 +56,11 @@ If GitHub Pages is already enabled for `main`, pushing to `main` is usually enou
 
 ## Main Files
 
-- `index.html`: homepage content and section structure
+- `index.html`: homepage content, internal links, and primary SEO metadata
+- `research/index.html`: research overview page for crawlable topic-specific content
+- `publications/index.html`: publication listing page with dedicated metadata
+- `cv/index.html`: biography and CV page with PDF download link
+- `contact/index.html`: contact and collaboration page
 - `css/style.css`: site styling and custom profile layout
 - `images/makoto-sato-profile.jpg`: profile photo used on the homepage
 - `files/makoto-sato-cv.pdf`: downloadable CV
