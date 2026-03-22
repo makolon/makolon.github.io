@@ -7,22 +7,48 @@
 
 	"use strict";
 
-	$(window).stellar({
-    responsive: true,
-    parallaxBackgrounds: true,
-    parallaxElements: true,
-    horizontalScrolling: false,
-    hideDistantElements: false,
-    scrollProperty: 'scroll'
-  });
+	var supportsMatchMedia = typeof window.matchMedia === 'function';
+	var isTouchDevice = (supportsMatchMedia &&
+		window.matchMedia('(hover: none), (pointer: coarse)').matches) ||
+		'ontouchstart' in window ||
+		navigator.maxTouchPoints > 0;
+	var prefersReducedMotion = supportsMatchMedia &&
+		window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+	var hasStellarTargets = $('[data-stellar-background-ratio], [data-stellar-ratio]').length > 0;
+	var hasScrollaxTargets = $('[data-scrollax], [data-scrollax-parent]').length > 0;
+
+	if (!isTouchDevice && !prefersReducedMotion && hasStellarTargets && typeof $.fn.stellar === 'function') {
+		$(window).stellar({
+	    responsive: true,
+	    parallaxBackgrounds: true,
+	    parallaxElements: true,
+	    horizontalScrolling: false,
+	    hideDistantElements: false,
+	    scrollProperty: 'scroll'
+	  });
+	}
 
 
 	var fullHeight = function() {
+		var $fullHeight = $('.js-fullheight');
+		if (!$fullHeight.length) {
+			return;
+		}
 
-		$('.js-fullheight').css('height', $(window).height());
-		$(window).resize(function(){
-			$('.js-fullheight').css('height', $(window).height());
-		});
+		var syncFullHeight = function() {
+			var isNarrowViewport = supportsMatchMedia &&
+				window.matchMedia('(max-width: 991.98px)').matches;
+
+			if (isTouchDevice || isNarrowViewport) {
+				$fullHeight.css('height', '');
+				return;
+			}
+
+			$fullHeight.css('height', window.innerHeight + 'px');
+		};
+
+		syncFullHeight();
+		$(window).on('resize orientationchange', syncFullHeight);
 
 	};
 	fullHeight();
@@ -38,7 +64,9 @@
 	loader();
 
 	// Scrollax
-   $.Scrollax();
+	if (!isTouchDevice && !prefersReducedMotion && hasScrollaxTargets && typeof $.Scrollax === 'function') {
+	   $.Scrollax();
+	}
 
 
    var burgerMenu = function() {
