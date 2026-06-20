@@ -231,8 +231,12 @@
             <h2 class="compact-title">News</h2>
             <ul class="news-list">
               <li>
+                <time datetime="2026-06">2026</time>
+                <span>Started a research internship at NVIDIA.</span>
+              </li>
+              <li>
                 <time datetime="2026">2026</time>
-                <span>Working on test-time scaling for in-context imitation learning with VLMs (SAIL).</span>
+                <span>SAIL — test-time scaling for in-context imitation learning with VLMs — accepted at IEEE/RSJ IROS 2026.</span>
               </li>
               <li>
                 <time datetime="2025">2025</time>
@@ -268,8 +272,8 @@
                   <p class="pub-authors">
                     <strong>Makoto Sato</strong>, Yusuke Iwasawa, Yujin Tang, So Kuroki
                   </p>
-                  <p class="pub-venue"><em>Working draft</em>, 2026</p>
-                  <p class="pub-links"><span class="pub-tag">draft</span></p>
+                  <p class="pub-venue">IEEE/RSJ IROS, 2026</p>
+                  <p class="pub-links"><span class="pub-tag">accepted</span></p>
                 </div>
               </article>
 
@@ -317,7 +321,10 @@
 
               <article class="pub-item">
                 <div class="pub-media">
-                  <div class="pub-media-placeholder">figure</div>
+                  <video
+                    src="videos/world-model.mp4"
+                    autoplay muted loop playsinline preload="metadata"
+                  ></video>
                 </div>
                 <div class="pub-body">
                   <h3 class="pub-title">Scaling Laws of Model Size for World Models</h3>
@@ -330,7 +337,10 @@
 
               <article class="pub-item">
                 <div class="pub-media">
-                  <div class="pub-media-placeholder">figure</div>
+                  <video
+                    src="videos/mid-level-imitation.mp4"
+                    autoplay muted loop playsinline preload="metadata"
+                  ></video>
                 </div>
                 <div class="pub-body">
                   <h3 class="pub-title">Imitation Learning with Mid-Level Representations for Object Rearrangement</h3>
@@ -393,7 +403,10 @@
 
               <article class="pub-item">
                 <div class="pub-media">
-                  <div class="pub-media-placeholder">video</div>
+                  <video
+                    src="videos/tamp-residual-rl.mp4"
+                    autoplay muted loop playsinline preload="metadata"
+                  ></video>
                 </div>
                 <div class="pub-body">
                   <h3 class="pub-title">Long-Horizon Manipulation with Task and Motion Planning</h3>
@@ -401,6 +414,42 @@
                   <p class="pub-summary">
                     Investigating planning-driven robot manipulation for long-horizon
                     tasks that require precise interaction and sequencing.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-media">
+                  <video
+                    src="videos/unitree-a1-ppo.mp4"
+                    autoplay muted loop playsinline preload="metadata"
+                  ></video>
+                </div>
+                <div class="pub-body">
+                  <h3 class="pub-title">Quadruped Locomotion for Unitree A1 via Massively Parallel PPO</h3>
+                  <p class="pub-authors">2023</p>
+                  <p class="pub-summary">
+                    Training the Unitree A1 quadruped to walk by running PPO across
+                    thousands of parallel simulation environments for fast, scalable
+                    reinforcement learning of locomotion.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pub-item">
+                <div class="pub-media">
+                  <video
+                    src="videos/multimodal-object-identification.mp4"
+                    autoplay muted loop playsinline preload="metadata"
+                  ></video>
+                </div>
+                <div class="pub-body">
+                  <h3 class="pub-title">Multimodal Object Identification with Vision and Piezoelectric Vibration Sensing</h3>
+                  <p class="pub-authors">2022</p>
+                  <p class="pub-summary">
+                    Undergraduate research on identifying objects from images and
+                    piezo-film (vibration) sensor signals, fusing the two modalities
+                    with a Siamese network for robust recognition.
                   </p>
                 </div>
               </article>
@@ -440,7 +489,11 @@
                 <h3 class="bio-sub">Experience</h3>
                 <ul class="bio-list">
                   <li>
-                    <time>2025 –</time>
+                    <time>2026 –</time>
+                    <div><strong>NVIDIA</strong><span>Research intern</span></div>
+                  </li>
+                  <li>
+                    <time>2025 – 2026</time>
                     <div><strong>Sakana AI, Inc.</strong><span>Research intern</span></div>
                   </li>
                   <li>
@@ -488,7 +541,7 @@
                 <h3 class="bio-sub">Toolbox</h3>
                 <p class="bio-toolbox">
                   Python · C++ · PyTorch · ROS · Docker · MuJoCo · Isaac Sim ·
-                  PyBullet · SAPIEN · Gazebo · CARLA
+                  Newton · PyBullet · SAPIEN · Gazebo · CARLA
                 </p>
               </div>
             </div>
