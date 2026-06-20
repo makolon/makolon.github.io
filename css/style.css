@@ -9642,8 +9642,26 @@ body.compact-home #colorlib-main {
   line-height: 1.5;
 }
 
+.bio-col--wide {
+  grid-column: 1 / -1;
+}
+
 .bio-list li > div:only-child {
   grid-column: 1 / -1;
+}
+
+.bio-list li > div:only-child strong {
+  display: inline;
+}
+
+.bio-list li > div:only-child span {
+  display: inline;
+  font-size: 0.92rem;
+}
+
+.bio-list li > div:only-child span::before {
+  content: " — ";
+  color: var(--muted);
 }
 
 .bio-list time {
