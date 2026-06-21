@@ -185,3 +185,67 @@
 
 
 })(jQuery);
+
+
+// Media lightbox for publication/research figures and videos
+(function () {
+  "use strict";
+
+  var triggers = document.querySelectorAll('.pub-media img, .pub-media video');
+  if (!triggers.length) return;
+
+  var overlay = document.createElement('div');
+  overlay.className = 'media-lightbox';
+  overlay.setAttribute('aria-hidden', 'true');
+  overlay.innerHTML =
+    '<button type="button" class="media-lightbox__close" aria-label="Close">&times;</button>' +
+    '<div class="media-lightbox__content"></div>';
+  document.body.appendChild(overlay);
+
+  var content = overlay.querySelector('.media-lightbox__content');
+  var closeBtn = overlay.querySelector('.media-lightbox__close');
+
+  function close() {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+    content.innerHTML = '';
+    document.body.classList.remove('media-lightbox-open');
+  }
+
+  function open(source) {
+    content.innerHTML = '';
+    var node;
+    if (source.tagName === 'VIDEO') {
+      node = document.createElement('video');
+      node.src = source.currentSrc || source.src;
+      node.controls = true;
+      node.autoplay = true;
+      node.loop = true;
+      node.playsInline = true;
+      node.muted = source.muted;
+    } else {
+      node = document.createElement('img');
+      node.src = source.currentSrc || source.src;
+      node.alt = source.alt || '';
+    }
+    content.appendChild(node);
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('media-lightbox-open');
+  }
+
+  Array.prototype.forEach.call(triggers, function (el) {
+    el.style.cursor = 'zoom-in';
+    el.addEventListener('click', function () {
+      open(el);
+    });
+  });
+
+  closeBtn.addEventListener('click', close);
+  overlay.addEventListener('click', function (e) {
+    if (e.target === overlay) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
+  });
+})();
